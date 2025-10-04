@@ -1,0 +1,234 @@
+[
+  {
+    "id": "device_iphone",
+    "term": "iPhone",
+    "category": "device_model",
+    "schema_column": "device_model",
+    "variations": ["iPhone", "iPhone 16", "iPhone 16 Pro", "iPhone 16 Pro Max", "iPhone 15", "iPhone 15 Pro", "iPhone 14"],
+    "match_type": "contains"
+  },
+  {
+    "id": "device_samsung",
+    "term": "Samsung",
+    "category": "device_model",
+    "schema_column": "device_model",
+    "variations": ["Samsung", "Samsung Galaxy S24", "Samsung Galaxy S23", "Samsung Galaxy Z Fold", "Samsung Galaxy Z Flip"],
+    "match_type": "contains"
+  },
+  {
+    "id": "device_galaxy",
+    "term": "Galaxy",
+    "category": "device_model",
+    "schema_column": "device_model",
+    "variations": ["Galaxy", "Galaxy S24", "Galaxy S23", "Galaxy Z Fold", "Galaxy Z Flip", "Galaxy A54"],
+    "match_type": "contains"
+  },
+  {
+    "id": "device_pixel",
+    "term": "Pixel",
+    "category": "device_model",
+    "schema_column": "device_model",
+    "variations": ["Pixel", "Google Pixel", "Pixel 8", "Pixel 8 Pro", "Pixel 9", "Pixel 7"],
+    "match_type": "contains"
+  },
+  {
+    "id": "device_oneplus",
+    "term": "OnePlus",
+    "category": "device_model",
+    "schema_column": "device_model",
+    "variations": ["OnePlus", "OnePlus 11", "OnePlus 12", "OnePlus Nord"],
+    "match_type": "contains"
+  },
+  {
+    "id": "device_motorola",
+    "term": "Motorola",
+    "category": "device_model",
+    "schema_column": "device_model",
+    "variations": ["Motorola", "Moto G", "Motorola Edge", "Moto Razr"],
+    "match_type": "contains"
+  },
+  {
+    "id": "network_5g",
+    "term": "5G",
+    "category": "network_type",
+    "schema_column": "network_type",
+    "variations": ["5G", "5G_NSA", "5G_SA", "5G Ultra Wideband"],
+    "match_type": "exact"
+  },
+  {
+    "id": "network_lte",
+    "term": "LTE",
+    "category": "network_type",
+    "schema_column": "network_type",
+    "variations": ["LTE", "4G_LTE", "4G LTE", "LTE Advanced"],
+    "match_type": "exact"
+  },
+  {
+    "id": "network_4g",
+    "term": "4G",
+    "category": "network_type",
+    "schema_column": "network_type",
+    "variations": ["4G", "4G_LTE"],
+    "match_type": "exact"
+  },
+  {
+    "id": "network_3g",
+    "term": "3G",
+    "category": "network_type",
+    "schema_column": "network_type",
+    "variations": ["3G", "3G HSPA"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_california",
+    "term": "California",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["California", "CA"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_texas",
+    "term": "Texas",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["Texas", "TX"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_newyork",
+    "term": "New York",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["New York", "NY"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_florida",
+    "term": "Florida",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["Florida", "FL"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_illinois",
+    "term": "Illinois",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["Illinois", "IL"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_pennsylvania",
+    "term": "Pennsylvania",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["Pennsylvania", "PA"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_ohio",
+    "term": "Ohio",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["Ohio", "OH"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_georgia",
+    "term": "Georgia",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["Georgia", "GA"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_michigan",
+    "term": "Michigan",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["Michigan", "MI"],
+    "match_type": "exact"
+  },
+  {
+    "id": "region_washington",
+    "term": "Washington",
+    "category": "region",
+    "schema_column": "region",
+    "variations": ["Washington", "WA"],
+    "match_type": "exact"
+  },
+  {
+    "id": "plan_postpaid",
+    "term": "Postpaid",
+    "category": "plan_type",
+    "schema_column": "plan_type",
+    "variations": ["Postpaid", "Post-paid", "Contract Plan"],
+    "match_type": "exact"
+  },
+  {
+    "id": "plan_prepaid",
+    "term": "Prepaid",
+    "category": "plan_type",
+    "schema_column": "plan_type",
+    "variations": ["Prepaid", "Pre-paid", "Pay-as-you-go"],
+    "match_type": "exact"
+  },
+  {
+    "id": "plan_unlimited",
+    "term": "Unlimited",
+    "category": "plan_type",
+    "schema_column": "plan_type",
+    "variations": ["Unlimited", "Unlimited Plan", "Unlimited Data"],
+    "match_type": "exact"
+  },
+  {
+    "id": "plan_limited",
+    "term": "Limited",
+    "category": "plan_type",
+    "schema_column": "plan_type",
+    "variations": ["Limited", "Limited Plan", "Capped Data"],
+    "match_type": "exact"
+  },
+  {
+    "id": "plan_family",
+    "term": "Family",
+    "category": "plan_type",
+    "schema_column": "plan_type",
+    "variations": ["Family", "Family Plan", "Family Share"],
+    "match_type": "exact"
+  },
+  {
+    "id": "status_active",
+    "term": "Active",
+    "category": "customer_status",
+    "schema_column": "customer_status",
+    "variations": ["Active", "Active_Paying", "Current"],
+    "match_type": "exact"
+  },
+  {
+    "id": "status_churned",
+    "term": "Churned",
+    "category": "customer_status",
+    "schema_column": "customer_status",
+    "variations": ["Churned", "Inactive", "Cancelled"],
+    "match_type": "exact"
+  },
+  {
+    "id": "status_suspended",
+    "term": "Suspended",
+    "category": "customer_status",
+    "schema_column": "customer_status",
+    "variations": ["Suspended", "Paused", "On Hold"],
+    "match_type": "exact"
+  },
+  {
+    "id": "status_trial",
+    "term": "Trial",
+    "category": "customer_status",
+    "schema_column": "customer_status",
+    "variations": ["Trial", "Free Trial", "Test Period"],
+    "match_type": "exact"
+  }
+]
